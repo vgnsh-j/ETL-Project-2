@@ -1,6 +1,6 @@
 # ETL Sales Pipeline - End-to-End ETL Testing
 
-## Tech Stack (【entity-Deloitte¦canonical_name=Deloitte】 JD Covered)
+## Tech Stack
 - Python, Pytest - Automation Framework
 - PySpark Logic (Pandas on local, PySpark on Databricks)
 - Azure Databricks - ETL Execution
