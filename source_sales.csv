@@ -1,0 +1,6 @@
+order_id,customer,product,quantity,price,order_date,region
+101,Ravi,Laptop,2,50000,2026-01-05,Chennai
+102,Priya,Mouse,,1500,2026-01-06,Chennai
+103,Ravi,Laptop,2,50000,2026-01-05,Chennai
+104,,Keyboard,1,2000,2026-01-07,Bangalore
+105,Arun,Monitor,1,12000,,Chennai
